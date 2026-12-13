@@ -1,6 +1,6 @@
 <!-- 1. BANNER SUPERIOR CON TU GIF -->
 <div align="center">
-  <img src="https://github.com/mhidalgo-r/mhidalgo-r/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" width="100%" alt="Banner" />
+  <img src="https://github.com/user-attachments/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" width="100%" alt="Banner" />
 </div>
 
 <br/>
@@ -9,8 +9,8 @@
 <div align="center">
 
 <!-- [![Portfolio](https://shields.io)](https://tu-portafolio.com) -->
-[![LinkedIn](img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mauricio-antonio-h-72b8b3139)
-[![Gmail](img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hmauro688@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/mauricio-antonio-h-72b8b3139)
+[![Gmail](https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hmauro688@gmail.com)
 <!-- [![Resume](https://shields.io)](https://enlace-a-tu-cv.com) -->
 
 </div>
@@ -23,7 +23,7 @@
 <hr/>
 
 <!-- 4. TEXTO A LA IZQUIERDA + IMAGEN A LA DERECHA -->
-<img align="right" width="230" src="https://giphy.com](https://github.com/mhidalgo-r/mhidalgo-r/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" alt="Coding visual" />
+<img align="right" width="230" src="https://github.com/user-attachments/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" alt="Coding visual" />
 
 <h4><b>AI & Data Developer | Full-Stack & Mobile</b></h4>
 
