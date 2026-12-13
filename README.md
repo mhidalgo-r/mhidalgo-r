@@ -1,6 +1,6 @@
 <!-- 1. BANNER SUPERIOR CON TU GIF -->
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" width="50%" alt="Banner" />
+  <img src="https://github.com/user-attachments/assets/23bf42ad-262f-439f-949b-e6e3acba1b8b" alt="Banner" style="width: 100%; height: 250px; object-fit: cover; object-position: center;"/>
 </div>
 
 <br/>
